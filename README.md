@@ -2,5 +2,4 @@ Copy the contents of waybar directory to your local config directory, edit main 
 
 
 
-Uploading waybarm.mp4…
 
